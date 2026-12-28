@@ -2,12 +2,6 @@
 
 Tracing for AI workflows across async code and background job queues.
 
-`Python` `FastAPI` `PostgreSQL` `SQLAlchemy` `Celery` `React`
-
-> One of four projects on running AI agents safely: [AgentHub](https://github.com/asquitt/agent-hub) · [AgentGuard](https://github.com/asquitt/agent-guard) · **AgentTrace** · [SynthArena](https://github.com/asquitt/synth-arena)
-
-## Overview
-
 An AI agent's work rarely happens in one function. A single request can fan out into nested model calls, background jobs, retries, and notifications. When something breaks, you need to follow that whole chain.
 
 AgentTrace records each step as a span in one trace, even when the work moves between async tasks and Celery workers. Traces are stored per organization in PostgreSQL, and raw prompts are **not** stored unless you turn that on.
